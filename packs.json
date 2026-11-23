@@ -9131,6 +9131,391 @@
         "window-frost_normal.png": "thumbs/glass-crystal-ice-v1.0.0/window-frost_normal.webp",
         "window-frost_roughness.png": "thumbs/glass-crystal-ice-v1.0.0/window-frost_roughness.webp"
       }
+    },
+    {
+      "name": "Net & Mesh",
+      "description": "30 seamless 2048x2048 PBR net and mesh material maps across 10 materials (base color, normal, and roughness).",
+      "size": "92.4 MB",
+      "downloadUrl": "https://github.com/Artbyo3/DEVIL-PAINTER_Asset_Library/releases/download/net-mesh-v1.0.0/Net_and_Mesh.zip",
+      "releaseTag": "net-mesh-v1.0.0",
+      "tags": [
+        "materials",
+        "pbr",
+        "2048",
+        "net",
+        "mesh",
+        "fishnet",
+        "hexagonal",
+        "apparel",
+        "seamless"
+      ],
+      "files": [
+        "cobweb-net.png",
+        "cobweb-net_normal.png",
+        "cobweb-net_roughness.png",
+        "diamond-net-black.png",
+        "diamond-net-black_normal.png",
+        "diamond-net-black_roughness.png",
+        "diamond-net-fine-nude.png",
+        "diamond-net-fine-nude_normal.png",
+        "diamond-net-fine-nude_roughness.png",
+        "diamond-net-fine-white.png",
+        "diamond-net-fine-white_normal.png",
+        "diamond-net-fine-white_roughness.png",
+        "diamond-net-red.png",
+        "diamond-net-red_normal.png",
+        "diamond-net-red_roughness.png",
+        "diamond-net-wide-gauge.png",
+        "diamond-net-wide-gauge_normal.png",
+        "diamond-net-wide-gauge_roughness.png",
+        "grid-net-sport.png",
+        "grid-net-sport_normal.png",
+        "grid-net-sport_roughness.png",
+        "hexagonal-net-black.png",
+        "hexagonal-net-black_normal.png",
+        "hexagonal-net-black_roughness.png",
+        "hexagonal-net-white.png",
+        "hexagonal-net-white_normal.png",
+        "hexagonal-net-white_roughness.png",
+        "metallic-net-silver.png",
+        "metallic-net-silver_normal.png",
+        "metallic-net-silver_roughness.png"
+      ],
+      "fileTags": {
+        "cobweb-net.png": [
+          "cobweb-net",
+          "cobweb",
+          "net",
+          "texture"
+        ],
+        "cobweb-net_normal.png": [
+          "cobweb-net",
+          "cobweb",
+          "net",
+          "texture"
+        ],
+        "cobweb-net_roughness.png": [
+          "cobweb-net",
+          "cobweb",
+          "net",
+          "texture"
+        ],
+        "diamond-net-black.png": [
+          "diamond-net-black",
+          "diamond",
+          "net",
+          "black",
+          "texture"
+        ],
+        "diamond-net-black_normal.png": [
+          "diamond-net-black",
+          "diamond",
+          "net",
+          "black",
+          "texture"
+        ],
+        "diamond-net-black_roughness.png": [
+          "diamond-net-black",
+          "diamond",
+          "net",
+          "black",
+          "texture"
+        ],
+        "diamond-net-fine-nude.png": [
+          "diamond-net-fine-nude",
+          "diamond",
+          "net",
+          "fine",
+          "nude",
+          "texture"
+        ],
+        "diamond-net-fine-nude_normal.png": [
+          "diamond-net-fine-nude",
+          "diamond",
+          "net",
+          "fine",
+          "nude",
+          "texture"
+        ],
+        "diamond-net-fine-nude_roughness.png": [
+          "diamond-net-fine-nude",
+          "diamond",
+          "net",
+          "fine",
+          "nude",
+          "texture"
+        ],
+        "diamond-net-fine-white.png": [
+          "diamond-net-fine-white",
+          "diamond",
+          "net",
+          "fine",
+          "white",
+          "texture"
+        ],
+        "diamond-net-fine-white_normal.png": [
+          "diamond-net-fine-white",
+          "diamond",
+          "net",
+          "fine",
+          "white",
+          "texture"
+        ],
+        "diamond-net-fine-white_roughness.png": [
+          "diamond-net-fine-white",
+          "diamond",
+          "net",
+          "fine",
+          "white",
+          "texture"
+        ],
+        "diamond-net-red.png": [
+          "diamond-net-red",
+          "diamond",
+          "net",
+          "red",
+          "texture"
+        ],
+        "diamond-net-red_normal.png": [
+          "diamond-net-red",
+          "diamond",
+          "net",
+          "red",
+          "texture"
+        ],
+        "diamond-net-red_roughness.png": [
+          "diamond-net-red",
+          "diamond",
+          "net",
+          "red",
+          "texture"
+        ],
+        "diamond-net-wide-gauge.png": [
+          "diamond-net-wide-gauge",
+          "diamond",
+          "net",
+          "wide",
+          "gauge",
+          "texture"
+        ],
+        "diamond-net-wide-gauge_normal.png": [
+          "diamond-net-wide-gauge",
+          "diamond",
+          "net",
+          "wide",
+          "gauge",
+          "texture"
+        ],
+        "diamond-net-wide-gauge_roughness.png": [
+          "diamond-net-wide-gauge",
+          "diamond",
+          "net",
+          "wide",
+          "gauge",
+          "texture"
+        ],
+        "grid-net-sport.png": [
+          "grid-net-sport",
+          "grid",
+          "net",
+          "sport",
+          "texture"
+        ],
+        "grid-net-sport_normal.png": [
+          "grid-net-sport",
+          "grid",
+          "net",
+          "sport",
+          "texture"
+        ],
+        "grid-net-sport_roughness.png": [
+          "grid-net-sport",
+          "grid",
+          "net",
+          "sport",
+          "texture"
+        ],
+        "hexagonal-net-black.png": [
+          "hexagonal-net-black",
+          "hexagonal",
+          "net",
+          "black",
+          "texture"
+        ],
+        "hexagonal-net-black_normal.png": [
+          "hexagonal-net-black",
+          "hexagonal",
+          "net",
+          "black",
+          "texture"
+        ],
+        "hexagonal-net-black_roughness.png": [
+          "hexagonal-net-black",
+          "hexagonal",
+          "net",
+          "black",
+          "texture"
+        ],
+        "hexagonal-net-white.png": [
+          "hexagonal-net-white",
+          "hexagonal",
+          "net",
+          "white",
+          "texture"
+        ],
+        "hexagonal-net-white_normal.png": [
+          "hexagonal-net-white",
+          "hexagonal",
+          "net",
+          "white",
+          "texture"
+        ],
+        "hexagonal-net-white_roughness.png": [
+          "hexagonal-net-white",
+          "hexagonal",
+          "net",
+          "white",
+          "texture"
+        ],
+        "metallic-net-silver.png": [
+          "metallic-net-silver",
+          "metallic",
+          "net",
+          "silver",
+          "texture"
+        ],
+        "metallic-net-silver_normal.png": [
+          "metallic-net-silver",
+          "metallic",
+          "net",
+          "silver",
+          "texture"
+        ],
+        "metallic-net-silver_roughness.png": [
+          "metallic-net-silver",
+          "metallic",
+          "net",
+          "silver",
+          "texture"
+        ]
+      },
+      "fileHashes": {
+        "cobweb-net.png": "7b2331f57f60055d2d4039711b7c1afb37c9500b648959a0f4087ced47c3b71e",
+        "cobweb-net_normal.png": "e1812e844ea33cd7f47c330642ad67a474337172d003595247f381ee5dede630",
+        "cobweb-net_roughness.png": "8a51812b4108f035a9d85399bf0d5c5cea5bdb16085f6ba70506de7a6bf8a253",
+        "diamond-net-black.png": "fcb7a38b3e89a4daa3d7f7cae90ee01b04d02c105cc9098586a0e92e0e8573bb",
+        "diamond-net-black_normal.png": "34c6a84b7e0a9b165c99047ca6f9a3623539a6dc029549693165d98103e607b3",
+        "diamond-net-black_roughness.png": "305144c0256505c8ad9799850bcf10e03691ef750c84cfb6692f4b7e09565487",
+        "diamond-net-fine-nude.png": "b955600b46983575b99b8b20d82c22ddbfc9342ccd578f78c8b45615cb56a8f2",
+        "diamond-net-fine-nude_normal.png": "811db546718f5c92a7283dd6a5b513c9da0d2071847e6fa97ae70b80924148c1",
+        "diamond-net-fine-nude_roughness.png": "143865c206607979c8ade732f34bdeedecaa9685501bedb4150e0c78afdc8bf0",
+        "diamond-net-fine-white.png": "3f24b62e0bee5a7e8e8c10209caf87c04fa6692ecdb2f457ede113659cd01a24",
+        "diamond-net-fine-white_normal.png": "0eb932904a0740bed639ad23604c0ecb2043186fac39e36e36ccac5ad3521562",
+        "diamond-net-fine-white_roughness.png": "2edceb90e50c60269f2f83b34c4f989f9414bac910497cdf0f10faf942787c83",
+        "diamond-net-red.png": "4476585fb043ebd0ec7bdd1740631c374ee1d9a35c57147cd6eac9be0c846af2",
+        "diamond-net-red_normal.png": "61c5779613e590fb066c5de34d526f560309eb1502657e5ba2066c3f2dbe916b",
+        "diamond-net-red_roughness.png": "46ad797a09ebd02e22e8b6bec40d5ba40ea09a9718986b0122cb11794812a866",
+        "diamond-net-wide-gauge.png": "d06c180b8364ee2af99e030918e76660157634a0175283732d7abb6e56680c91",
+        "diamond-net-wide-gauge_normal.png": "912ccce427e7534fa3873dbc3a223bad3465a2198e33f81e6f146eb85ac020ec",
+        "diamond-net-wide-gauge_roughness.png": "c2028fbb584287a9465b285df858d4023cd54b92cbc35e536556cf9abfb3028c",
+        "grid-net-sport.png": "40ba87e1664aa355ade4c1da112448895e6fa59b565967a895d8275e1c5b67e4",
+        "grid-net-sport_normal.png": "bb728c318cc59b1b7c46f7f5bd3b760c11490d46c903b8e7225d8344af629fb9",
+        "grid-net-sport_roughness.png": "aa775e4e0b3dde2da1afa5066bc1519c5532fd7f5027b44e7e6b837d5e49dbf3",
+        "hexagonal-net-black.png": "109d8d82552eca7f6cda95879d89f8b5cffc759fe30549ddfb47450a0c61bd98",
+        "hexagonal-net-black_normal.png": "0ca71a85bc85e7f26f0a18597c1b2228c4de4cc66fe2b27cc7c70146b9465894",
+        "hexagonal-net-black_roughness.png": "2cf9ffc9e1dd59531f82779ddf1ad1b21ececb5950298cfb4f6462f4b17c89ca",
+        "hexagonal-net-white.png": "b11c653f276f443d1fb869b971b629a966dabd8f6fb9a0e150fd567d8fc3bb45",
+        "hexagonal-net-white_normal.png": "53447589d4b035d6e3affebb83f4687a54addbf4ca5e3a063db6f49e6923dc76",
+        "hexagonal-net-white_roughness.png": "2e6dc4036f3b68e81bc77f691abbafff275deffc91c9036c2be110c554050b94",
+        "metallic-net-silver.png": "035063fad960ba821ec2de39c36d21c00720c5a4f26eeb8c88b7d469944958cd",
+        "metallic-net-silver_normal.png": "98f38335a285e6ef8956b70990a48b297b418edbbed9748b2865e16dd9c1ca27",
+        "metallic-net-silver_roughness.png": "7bc7df0e138d8d6b7ea7459b05beb5ebc78cd1aa88d68aa8c8312e4c9046950c"
+      },
+      "materials": {
+        "cobweb-net": {
+          "base": "cobweb-net.png",
+          "normal": "cobweb-net_normal.png",
+          "roughness": "cobweb-net_roughness.png"
+        },
+        "diamond-net-black": {
+          "base": "diamond-net-black.png",
+          "normal": "diamond-net-black_normal.png",
+          "roughness": "diamond-net-black_roughness.png"
+        },
+        "diamond-net-fine-nude": {
+          "base": "diamond-net-fine-nude.png",
+          "normal": "diamond-net-fine-nude_normal.png",
+          "roughness": "diamond-net-fine-nude_roughness.png"
+        },
+        "diamond-net-fine-white": {
+          "base": "diamond-net-fine-white.png",
+          "normal": "diamond-net-fine-white_normal.png",
+          "roughness": "diamond-net-fine-white_roughness.png"
+        },
+        "diamond-net-red": {
+          "base": "diamond-net-red.png",
+          "normal": "diamond-net-red_normal.png",
+          "roughness": "diamond-net-red_roughness.png"
+        },
+        "diamond-net-wide-gauge": {
+          "base": "diamond-net-wide-gauge.png",
+          "normal": "diamond-net-wide-gauge_normal.png",
+          "roughness": "diamond-net-wide-gauge_roughness.png"
+        },
+        "grid-net-sport": {
+          "base": "grid-net-sport.png",
+          "normal": "grid-net-sport_normal.png",
+          "roughness": "grid-net-sport_roughness.png"
+        },
+        "hexagonal-net-black": {
+          "base": "hexagonal-net-black.png",
+          "normal": "hexagonal-net-black_normal.png",
+          "roughness": "hexagonal-net-black_roughness.png"
+        },
+        "hexagonal-net-white": {
+          "base": "hexagonal-net-white.png",
+          "normal": "hexagonal-net-white_normal.png",
+          "roughness": "hexagonal-net-white_roughness.png"
+        },
+        "metallic-net-silver": {
+          "base": "metallic-net-silver.png",
+          "normal": "metallic-net-silver_normal.png",
+          "roughness": "metallic-net-silver_roughness.png"
+        }
+      },
+      "sha256": "d619063f9b9df48eca66fd103c50887d92c1bd3a6553c1c6015ffb5b0b34dcca",
+      "thumbs": {
+        "cobweb-net.png": "thumbs/net-mesh-v1.0.0/cobweb-net.webp",
+        "cobweb-net_normal.png": "thumbs/net-mesh-v1.0.0/cobweb-net_normal.webp",
+        "cobweb-net_roughness.png": "thumbs/net-mesh-v1.0.0/cobweb-net_roughness.webp",
+        "diamond-net-black.png": "thumbs/net-mesh-v1.0.0/diamond-net-black.webp",
+        "diamond-net-black_normal.png": "thumbs/net-mesh-v1.0.0/diamond-net-black_normal.webp",
+        "diamond-net-black_roughness.png": "thumbs/net-mesh-v1.0.0/diamond-net-black_roughness.webp",
+        "diamond-net-fine-nude.png": "thumbs/net-mesh-v1.0.0/diamond-net-fine-nude.webp",
+        "diamond-net-fine-nude_normal.png": "thumbs/net-mesh-v1.0.0/diamond-net-fine-nude_normal.webp",
+        "diamond-net-fine-nude_roughness.png": "thumbs/net-mesh-v1.0.0/diamond-net-fine-nude_roughness.webp",
+        "diamond-net-fine-white.png": "thumbs/net-mesh-v1.0.0/diamond-net-fine-white.webp",
+        "diamond-net-fine-white_normal.png": "thumbs/net-mesh-v1.0.0/diamond-net-fine-white_normal.webp",
+        "diamond-net-fine-white_roughness.png": "thumbs/net-mesh-v1.0.0/diamond-net-fine-white_roughness.webp",
+        "diamond-net-red.png": "thumbs/net-mesh-v1.0.0/diamond-net-red.webp",
+        "diamond-net-red_normal.png": "thumbs/net-mesh-v1.0.0/diamond-net-red_normal.webp",
+        "diamond-net-red_roughness.png": "thumbs/net-mesh-v1.0.0/diamond-net-red_roughness.webp",
+        "diamond-net-wide-gauge.png": "thumbs/net-mesh-v1.0.0/diamond-net-wide-gauge.webp",
+        "diamond-net-wide-gauge_normal.png": "thumbs/net-mesh-v1.0.0/diamond-net-wide-gauge_normal.webp",
+        "diamond-net-wide-gauge_roughness.png": "thumbs/net-mesh-v1.0.0/diamond-net-wide-gauge_roughness.webp",
+        "grid-net-sport.png": "thumbs/net-mesh-v1.0.0/grid-net-sport.webp",
+        "grid-net-sport_normal.png": "thumbs/net-mesh-v1.0.0/grid-net-sport_normal.webp",
+        "grid-net-sport_roughness.png": "thumbs/net-mesh-v1.0.0/grid-net-sport_roughness.webp",
+        "hexagonal-net-black.png": "thumbs/net-mesh-v1.0.0/hexagonal-net-black.webp",
+        "hexagonal-net-black_normal.png": "thumbs/net-mesh-v1.0.0/hexagonal-net-black_normal.webp",
+        "hexagonal-net-black_roughness.png": "thumbs/net-mesh-v1.0.0/hexagonal-net-black_roughness.webp",
+        "hexagonal-net-white.png": "thumbs/net-mesh-v1.0.0/hexagonal-net-white.webp",
+        "hexagonal-net-white_normal.png": "thumbs/net-mesh-v1.0.0/hexagonal-net-white_normal.webp",
+        "hexagonal-net-white_roughness.png": "thumbs/net-mesh-v1.0.0/hexagonal-net-white_roughness.webp",
+        "metallic-net-silver.png": "thumbs/net-mesh-v1.0.0/metallic-net-silver.webp",
+        "metallic-net-silver_normal.png": "thumbs/net-mesh-v1.0.0/metallic-net-silver_normal.webp",
+        "metallic-net-silver_roughness.png": "thumbs/net-mesh-v1.0.0/metallic-net-silver_roughness.webp"
+      }
     }
   ]
 }
